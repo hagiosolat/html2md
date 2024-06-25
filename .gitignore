@@ -8,6 +8,7 @@ pubspec.lock
 # Directory created by dartdoc
 doc/api/
 
-.vscode/
 
 .dart_tool/
+config.bat
+node_modules
